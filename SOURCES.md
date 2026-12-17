@@ -15,3 +15,8 @@
 - License: MIT, copied to `LICENSES/majidmanzarpour-threejs-game-skills-MIT.txt`
 
 The source files are retained in their upstream directory structure, with no content edits.
+
+## Own skills
+
+- Directory: `own/`
+- `own/realtime-reflections/` — written for my projects (December 2026). Vocabulary follows the Game Dev Dictionary (<https://hypercho.com/>); the planar, probe, SSR and Fresnel references paraphrase and link its entries. Other references draw on the published graphics literature cited inside each file.
